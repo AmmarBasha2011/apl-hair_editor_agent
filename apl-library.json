@@ -1,20 +1,20 @@
 {
-  "name": "hair_editor_agent",
-  "package": "hair-editor-agent",
-  "version": "1.0.0",
-  "title": "مكتبة hair_editor_agent — مكتبة hair_editor_agent للغة APL للغة APL",
-  "description": "مكتبة hair_editor_agent للغة APL. كلمات عربية للغة APL تلف حزمة hair_editor_agent.",
-  "entry": "hair_editor_agent_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hair-editor-agent"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hair_editor_agent"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hair_editor_agent"
+ "name": "hair_editor_agent",
+ "package": "hair-editor-agent",
+ "version": "1.0.0",
+ "title": "مكتبة hair_editor_agent للغة APL",
+ "description": "مكتبة hair_editor_agent للغة APL. كلمات عربية للغة APL تلف حزمة hair_editor_agent.",
+ "entry": "hair_editor_agent_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hair-editor-agent"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hair_editor_agent"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hair_editor_agent"
 }
